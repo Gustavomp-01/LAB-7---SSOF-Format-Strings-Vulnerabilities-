@@ -5,7 +5,7 @@ PORT = 25194
 
 s = remote(SERVER, PORT, timeout=9999) # Estabilish the connection.
 
-elf = ELF("/home/gustavo17/Documents/Segurança de Software (VSDD)/LAB 7/03_write")
+elf = ELF("/home/gustavo17/Documents/Segurança de Software (VSDD)/LAB 7/04_match_value")
 target_address = elf.symbols['target']
 
 # Uso o p32() para inverter o endereço.
